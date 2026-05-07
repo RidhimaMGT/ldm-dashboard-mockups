@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Updated 2025 LDM Dashboard - Longitudinal Mockup</title>
+    <link rel="stylesheet" href="assets/css/styles.css?v=13">
+  </head>
+  <body data-dashboard="dashboard-2025">
+    <header class="dashboard-header">
+      <div class="utility-row">
+        <a href="index.html">Dashboard family</a>
+        <a href="2026-ai-school-board.html">2026 AI and school boards</a>
+        <a class="active" href="2025-longitudinal.html">2025/longitudinal update</a>
+      </div>
+      <h1>ECONOMIC MOBILITY PUBLIC GOODS SURVEY</h1>
+      <div class="intro-band">
+        This mockup preserves the existing 2025 dashboard format and adds 2026 values only where the 2026 survey repeats or reasonably maps to the same measure. Items not repeated in 2026 remain labeled as 2025-only.
+      </div>
+      <nav class="tab-nav" aria-label="Longitudinal dashboard pages">
+        <button class="tab-button active" data-tab="awareness" type="button">Awareness & Adoption</button>
+        <button class="tab-button" data-tab="networks" type="button">Networks & Other Influencers</button>
+        <button class="tab-button" data-tab="priorities" type="button">Priorities, Data & Decision-Making</button>
+        <button class="tab-button" data-tab="respondents" type="button">Respondent Information</button>
+        <button class="tab-button" data-tab="exploratory" type="button">Exploratory</button>
+        <button class="tab-button" data-tab="doc-2025" type="button">Documentation</button>
+      </nav>
+    </header>
+
+    <main class="dashboard-page">
+      <section class="dashboard-tab active" id="awareness" aria-labelledby="awareness-title">
+        <h2 id="awareness-title" class="sr-only">Awareness & Adoption of Public Goods</h2>
+        <div class="small-kpi-row">
+          <div id="kpi-longitudinal-awareness"></div>
+        </div>
+
+        <div class="section-band">PG-Specific Awareness and Adoption</div>
+        <div class="two-column">
+          <div id="heard-comparison-chart" class="chart-block"></div>
+          <div id="used-comparison-chart" class="chart-block"></div>
+        </div>
+
+        <h3 class="italic-heading">Change from 2024 to 2026 for Priority Public Goods</h3>
+        <div class="two-column">
+          <div id="heard-slope-chart" class="chart-block"></div>
+          <div id="used-slope-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">Barriers to and Needs for Adoption</div>
+        <div id="barriers-likert-chart" class="chart-block wide"></div>
+        <div id="poverty-likert-chart" class="chart-block wide"></div>
+      </section>
+
+      <section class="dashboard-tab" id="networks" aria-labelledby="networks-title">
+        <h2 id="networks-title" class="sr-only">Networks & Other Influencers</h2>
+        <div class="section-band">Sources of Ideas and Support</div>
+        <div id="sources-2025-chart" class="chart-block wide"></div>
+
+        <div class="section-band">Foundations and Think Tanks</div>
+        <div class="two-column">
+          <div id="foundations-2025-chart" class="chart-block"></div>
+          <div id="think-tanks-2025-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">Network Membership and Sources of Support</div>
+        <div id="networks-membership-chart" class="chart-block wide"></div>
+      </section>
+
+      <section class="dashboard-tab" id="priorities" aria-labelledby="priorities-title">
+        <h2 id="priorities-title" class="sr-only">Priorities, Data & Decision-Making</h2>
+        <p class="year-context">In 2025:</p>
+        <div id="process-likert-chart" class="chart-block wide"></div>
+
+        <p class="chart-note priorities-note">Note: The percentages of respondents for the following multiple-select questions do not add up to 100%.</p>
+        <div class="section-band">Minority Focus Areas &amp; Barriers</div>
+        <div class="two-column align-start">
+          <div id="minority-focus-chart" class="chart-block"></div>
+          <div id="groups-facing-barriers-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">Data Support</div>
+        <div class="two-column align-start">
+          <div id="data-support-chart" class="chart-block"></div>
+          <div id="role-available-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">Strategic Priorities</div>
+        <div id="strategic-priorities-chart" class="chart-block wide"></div>
+      </section>
+
+      <section class="dashboard-tab" id="exploratory" aria-labelledby="exploratory-title">
+        <h2 id="exploratory-title" class="sr-only">Exploratory</h2>
+        <p class="filter-instruction">Select filters to break down the question results</p>
+        <div class="year-picker-row">
+          <label for="exploratory-year">Select a Year</label>
+          <select id="exploratory-year">
+            <option>2025</option>
+            <option>2026</option>
+          </select>
+        </div>
+
+        <div class="filter-panel">
+          <div class="filter-grid">
+            <label>For which do you serve?<select><option>(All)</option></select></label>
+            <label>Which describes your position in local government?<select><option>(All)</option></select></label>
+            <label>What department do you work in?<select><option>(All)</option></select></label>
+            <label>Describe the community you serve?<select><option>(All)</option></select></label>
+            <label>How many people live in the community you serve?<select><option>(All)</option></select></label>
+            <label>How long have you served in your current role?<select><option>(All)</option></select></label>
+            <label>Region<select><option>(All)</option></select></label>
+            <label>Community economic characteristics<select><option>(All)</option></select></label>
+          </div>
+        </div>
+
+        <div class="question-controls">
+          <label>Select a question:
+            <select>
+              <option>Q6: Which of the following have you heard of before?</option>
+            </select>
+          </label>
+          <label>Select a Response View:
+            <select>
+              <option>% Row</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="exploratory-heatmap-chart" class="chart-block wide"></div>
+        <div class="exploratory-actions">
+          <p>Note: Rows may not sum to totals because respondents could choose more than one response option for some questions.</p>
+          <button type="button">Download Excel</button>
+        </div>
+        <div id="exploratory-difference-chart" class="chart-block wide"></div>
+      </section>
+
+      <section class="dashboard-tab" id="respondents" aria-labelledby="respondents-title">
+        <h2 id="respondents-title" class="sr-only">Respondent Information</h2>
+        <div class="year-picker-row">
+          <label for="respondent-year">Select a Year</label>
+          <select id="respondent-year">
+            <option>2025</option>
+            <option>2026</option>
+          </select>
+        </div>
+
+        <div class="section-band">Community-level Characteristics</div>
+        <div class="three-column respondent-grid">
+          <div id="type-government-chart" class="chart-block"></div>
+          <div id="population-treemap-chart" class="chart-block"></div>
+          <div id="urbanicity-chart" class="chart-block"></div>
+        </div>
+        <div class="three-column respondent-grid">
+          <div id="trump-vote-chart" class="chart-block"></div>
+          <div id="community-poc-chart" class="chart-block"></div>
+          <div id="leader-service-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">Respondent-level Characteristics</div>
+        <div class="three-column respondent-grid">
+          <div id="current-position-chart" class="chart-block"></div>
+          <div id="department-chart" class="chart-block"></div>
+          <div id="tenure-respondent-chart" class="chart-block"></div>
+        </div>
+        <div id="respondent-poc-chart" class="chart-block wide"></div>
+        <div class="respondent-notes">
+          <p>*Data for these questions is only available for wave 1 respondents, so the overall n-sizes may be smaller.</p>
+          <p>**Person of color is defined as any respondent who indicated their race or ethnic background was one of the listed non-white categories.</p>
+        </div>
+
+        <div class="section-band">Respondent State of Service</div>
+        <div class="two-column state-service-layout">
+          <div id="state-service-bars-chart" class="chart-block"></div>
+          <div id="state-hex-chart" class="chart-block"></div>
+        </div>
+      </section>
+
+      <section class="dashboard-tab" id="doc-2025" aria-labelledby="doc-2025-title">
+        <h2 id="doc-2025-title" class="sr-only">Documentation</h2>
+        <div class="documentation-grid">
+          <section>
+            <h3>Reusable 2025 design patterns</h3>
+            <ul class="tight-list">
+              <li>Large serif title and compact explanatory teal banner.</li>
+              <li>Rectangular tab navigation using pale blue, blue-gray, and cream fills.</li>
+              <li>Teal section bands with concise chart titles and direct labels.</li>
+              <li>Horizontal bars, slope charts, and stacked agreement bars rather than ornate cards.</li>
+            </ul>
+          </section>
+          <section>
+            <h3>Longitudinal metrics carried forward</h3>
+            <p>Strategic priorities, economic mobility barriers, poverty reduction views, groups facing barriers, public goods/resource awareness, resource use, national networks, tenure, and respondent context. Items not repeated in 2026 remain labeled as 2025-only.</p>
+          </section>
+          <section>
+            <h3>Do not trend without matching question wording</h3>
+            <p>AI maturity, AI schoolwork policies, parent sentiment, CCL, CTE, postsecondary data use, and AI 2050 impacts are 2026-only in this mockup.</p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/data.js?v=13"></script>
+    <script src="assets/js/charts.js?v=13"></script>
+    <script src="assets/js/app.js?v=13"></script>
+  </body>
+</html>

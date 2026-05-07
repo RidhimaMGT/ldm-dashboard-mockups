@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2026 LDM Dashboard - AI and School Boards</title>
+    <link rel="stylesheet" href="assets/css/styles.css?v=12">
+  </head>
+  <body data-dashboard="dashboard-2026">
+    <header class="dashboard-header">
+      <div class="utility-row">
+        <a href="index.html">Dashboard family</a>
+        <a class="active" href="2026-ai-school-board.html">2026 AI and school boards</a>
+        <a href="2025-longitudinal.html">2025/longitudinal update</a>
+      </div>
+      <h1>2026 LDM DASHBOARD</h1>
+      <div class="intro-band">
+        A stakeholder-facing view of the 2026 CivicPulse-MGT survey, focused on how local decision-makers and school board officials view AI, governance, economic mobility, and the future workforce.
+      </div>
+      <nav class="tab-nav" aria-label="2026 dashboard pages">
+        <button class="tab-button active" data-tab="overview" type="button">Overview</button>
+        <button class="tab-button" data-tab="ai-trends" type="button">AI Trends</button>
+        <button class="tab-button" data-tab="school-board" type="button">School Board Insights</button>
+        <button class="tab-button" data-tab="mobility-resources" type="button">Mobility & Resources</button>
+        <button class="tab-button" data-tab="doc-2026" type="button">Documentation</button>
+      </nav>
+    </header>
+
+    <main class="dashboard-page">
+      <section class="dashboard-tab active" id="overview" aria-labelledby="overview-title">
+        <div class="year-context">
+          <span>New in 2026</span>
+          <p>AI, school board policy, postsecondary outcomes data, career-connected learning, and CTE are new or expanded 2026 content areas. Placeholder values are used until survey results are available.</p>
+        </div>
+
+        <h2 id="overview-title">2026 Stakeholder Overview</h2>
+        <div id="kpi-2026-overview" class="kpi-grid"></div>
+
+        <div class="section-band">Top 2026 Storylines</div>
+        <div class="story-grid">
+          <article class="story-note">
+            <h3>AI is now a governance issue.</h3>
+            <p>The 2026 survey asks whether leaders view AI as an opportunity or threat, how often they use it, how confident they are evaluating vendor risks, and what concrete AI actions their organizations have taken.</p>
+          </article>
+          <article class="story-note">
+            <h3>School boards enter the LDM frame.</h3>
+            <p>School board officials answer a dedicated set of questions on K-12 challenges, AI student-use policies, parent sentiment, postsecondary data, CCL, and CTE access.</p>
+          </article>
+          <article class="story-note">
+            <h3>Economic mobility remains the connective tissue.</h3>
+            <p>Legacy measures on barriers, community groups facing obstacles, poverty reduction, and information resources are retained so 2026 can support continuity and new audience needs.</p>
+          </article>
+        </div>
+
+        <div class="section-band">Recommended Page Opportunities</div>
+        <div class="two-column">
+          <section>
+            <h3>Pages already reflected in wireframes</h3>
+            <ul class="tight-list">
+              <li>AI Trends: perception, usage, barriers, and supports.</li>
+              <li>School Board Insights: K-12 challenges, AI policy, parent sentiment, postsecondary data, CCL, and CTE.</li>
+              <li>Mobility & Resources: economic mobility ratings, barriers, and information resource needs.</li>
+            </ul>
+          </section>
+          <section>
+            <h3>Additional page ideas from the 2026 survey</h3>
+            <ul class="tight-list">
+              <li>AI and Economic Mobility to 2050: expected changes in jobs, incomes, inequality, surveillance, polarization, and bias.</li>
+              <li>Responsible AI Readiness: confidence evaluating vendor risks plus policies, training, staff ownership, and budget actions.</li>
+              <li>Future Workforce Pathways: CCL support, CTE access, CTE barriers, and whether AI increases the perceived importance of CTE.</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <section class="dashboard-tab" id="ai-trends" aria-labelledby="ai-trends-title">
+        <h2 id="ai-trends-title">AI Trends</h2>
+        <div id="kpi-ai-trends" class="kpi-grid"></div>
+
+        <div class="section-band">AI Maturity - Perception vs Reality</div>
+        <div class="two-column align-start">
+          <div>
+            <div id="ai-maturity-chart" class="chart-block"></div>
+          </div>
+          <aside class="definition-box">
+            <h3>Actual segmentation logic</h3>
+            <p><strong>Leaders:</strong> opportunity view, daily use, high confidence, and useful for more than three tasks.</p>
+            <p><strong>Experimenters:</strong> opportunity view, weekly use, some confidence, and useful for at least two tasks.</p>
+            <p><strong>Skeptics:</strong> opportunity view, rare use, low confidence, and useful for zero to one tasks.</p>
+            <p><strong>Restrictive:</strong> threat view, no use, no confidence, and AI not useful.</p>
+          </aside>
+        </div>
+
+        <div class="section-band">AI Usefulness & Long-Term Impact</div>
+        <div class="two-column">
+          <div id="ai-usefulness-chart" class="chart-block"></div>
+          <div id="ai-impact-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">AI in Practice</div>
+        <div class="two-column">
+          <div id="ai-actions-local-chart" class="chart-block"></div>
+          <div id="ai-actions-school-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">AI Barriers & Support Needs</div>
+        <div class="two-column">
+          <div id="ai-barriers-chart" class="chart-block"></div>
+          <div id="ai-support-chart" class="chart-block"></div>
+        </div>
+      </section>
+
+      <section class="dashboard-tab" id="school-board" aria-labelledby="school-board-title">
+        <h2 id="school-board-title">School Board Insights</h2>
+        <div id="kpi-school-board" class="kpi-grid"></div>
+
+        <div class="section-band">K-12 Challenges & AI Potential</div>
+        <div class="two-column">
+          <div id="k12-challenges-chart" class="chart-block"></div>
+          <div id="ai-potential-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">AI Use Policy and Parent Sentiment</div>
+        <div class="two-column">
+          <div id="student-policy-chart" class="chart-block"></div>
+          <div id="parent-sentiment-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">CCL and Student Post-Secondary Outcomes</div>
+        <div class="two-column">
+          <div id="postsecondary-data-chart" class="chart-block"></div>
+          <div id="ccl-support-chart" class="chart-block"></div>
+        </div>
+        <div class="two-column">
+          <div id="cte-access-chart" class="chart-block"></div>
+          <div id="cte-barriers-chart" class="chart-block"></div>
+        </div>
+      </section>
+
+      <section class="dashboard-tab" id="mobility-resources" aria-labelledby="mobility-title">
+        <h2 id="mobility-title">Economic Mobility & Information Resources</h2>
+
+        <div class="section-band">Economic Mobility Context</div>
+        <div class="two-column">
+          <div id="mobility-rating-chart" class="chart-block"></div>
+          <div id="resource-improvement-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">Barriers to Economic Mobility Initiatives</div>
+        <div class="two-column">
+          <div id="mobility-barriers-local-chart" class="chart-block"></div>
+          <div id="mobility-barriers-school-chart" class="chart-block"></div>
+        </div>
+
+        <div class="section-band">Missing Page Opportunity</div>
+        <div class="callout-row">
+          <div class="callout">
+            <strong>AI and information resources</strong>
+            <span>The 2026 survey asks what role leaders see AI playing in improving economic mobility information resources. This could become a future qualitative insights page once open-ended coding is available.</span>
+          </div>
+          <div class="callout">
+            <strong>2050 economic mobility impacts</strong>
+            <span>The forward-looking AI impact question is distinct from legacy measures and should be labeled as a 2026-only view.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard-tab" id="doc-2026" aria-labelledby="doc-title">
+        <h2 id="doc-title">Documentation</h2>
+        <div class="documentation-grid">
+          <section>
+            <h3>Source documents reviewed</h3>
+            <ul class="tight-list">
+              <li>2026 CivicPulse-MGT Survey.</li>
+              <li>2026 Dashboard Wireframe Ideas.</li>
+              <li>2025 LDM Survey for legacy continuity.</li>
+              <li>Existing 2025 Tableau dashboard visual reference.</li>
+            </ul>
+          </section>
+          <section>
+            <h3>2026-only content labels</h3>
+            <p>AI maturity, AI barriers/support needs, school board AI policy, parent sentiment, postsecondary data, CCL, CTE, and 2050 AI impact expectations should be treated as 2026-specific unless future waves repeat them.</p>
+          </section>
+          <section>
+            <h3>Placeholder data</h3>
+            <p>All numeric values on this page are placeholders for layout and storytelling only. Replace the objects in <code>assets/js/data.js</code> with analyzed survey results.</p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/data.js?v=12"></script>
+    <script src="assets/js/charts.js?v=12"></script>
+    <script src="assets/js/app.js?v=12"></script>
+  </body>
+</html>
